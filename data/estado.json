@@ -830,6 +830,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "RBRK|2026-11-30": {
+   "detetado": "2026-11-30T21:11:57.049293+00:00",
+   "entregue": "2026-11-30T16:09:11-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+   "eps": 0.27,
+   "ajustado": true,
+   "frase": "Non-GAAP net income (loss) per share, diluted 0.27 0.10 0.63 (0.06)",
+   "frases": [],
+   "evento": {
+    "simbolo": "RBRK",
+    "nome": "Rubrik, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 24055185073.74504,
+    "quando": "2026-11-30T21:00:00+00:00",
+    "dia": "2026-11-30",
+    "momento": "AMC",
+    "eps_estimado": 0.08,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
