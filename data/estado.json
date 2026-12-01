@@ -110,6 +110,19 @@
    "movimento_alerta_pct": 1.5221168,
    "tipo_alerta": "sessão",
    "antecipado": false
+  },
+  "HQY|2026-12-01": {
+   "simbolo": "HQY",
+   "nome": "HealthEquity, Inc.",
+   "mercado": "NASDAQ",
+   "dia": "2026-12-01",
+   "quando": "2026-12-01T21:00:00+00:00",
+   "momento": "AMC",
+   "surpresa_pct": 11.304347826086968,
+   "alerta_em": "2026-12-01T21:03:52.501953+00:00",
+   "movimento_alerta_pct": 0.0,
+   "tipo_alerta": "after-hours",
+   "antecipado": true
   }
  },
  "eu_eventos": [],
@@ -888,6 +901,59 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "OKTA|2026-12-01": {
+   "detetado": "2026-12-01T21:03:52.501953+00:00",
+   "entregue": "2026-12-01T16:02:42-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm",
+   "eps": 1.04,
+   "ajustado": true,
+   "frase": "Non-GAAP net income per share, diluted 1.04 0.82 3.00 2.60",
+   "frases": [
+    "RPO: RPO, or subscription backlog, was $5.019 billion, an increase of 17% year-over-year. cRPO, which represents subscription backlog expected to be recognized over the next 12 months, was $2.671 billion, up 15% compared to the third quarter of fiscal 2026."
+   ],
+   "evento": {
+    "simbolo": "OKTA",
+    "nome": "Okta, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 36149471278.43555,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 0.93,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
+  },
+  "HQY|2026-12-01": {
+   "detetado": "2026-12-01T21:03:52.501953+00:00",
+   "entregue": "2026-12-01T16:02:33-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/hqyearningsrelease-fy27q3.htm",
+   "eps": 1.28,
+   "ajustado": true,
+   "frase": "Net income per diluted share rose 46% to $0.86 from $0.59 one year ago, and non-GAAP net income per diluted share increased 27% to $1.28",
+   "frases": [
+    "New HSAs from sales grew 27% year over year, and we raised our fiscal 2027 outlook as we enter our peak season with strong momentum,\" said Scott Cutler, President and CEO of HealthEquity.",
+    "For the fiscal year ending January 31, 2027, management is raising guidance and now expects revenues of $1.418 billion to $1.425 billion.",
+    "Its outlook for net income is between $259 million and $264 million, resulting in net income of $3.08 to $3.14 per diluted share."
+   ],
+   "evento": {
+    "simbolo": "HQY",
+    "nome": "HealthEquity, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 7797570676.250244,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 1.15,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "alertado",
+   "surpresa_pct": 11.304347826086968,
+   "movimento_pct": 0.0,
+   "alertado_em": "2026-12-01T21:03:52.501953+00:00"
   }
  }
 }
