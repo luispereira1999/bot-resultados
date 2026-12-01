@@ -954,6 +954,150 @@
    "surpresa_pct": 11.304347826086968,
    "movimento_pct": 0.0,
    "alertado_em": "2026-12-01T21:03:52.501953+00:00"
+  },
+  "NCNO|2026-12-01": {
+   "detetado": "2026-12-01T21:08:01.731382+00:00",
+   "entregue": "2026-12-01T16:07:22-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1902733/000190273326000126/thirdquarterfy27earningspr.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "NCNO",
+    "nome": "nCino, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 2134813409.5292091,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 0.33,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
+  },
+  "ASAN|2026-12-01": {
+   "detetado": "2026-12-01T21:08:01.731382+00:00",
+   "entregue": "2026-12-01T16:07:00-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/asana8-kex991q3fy27.htm",
+   "eps": 0.09,
+   "ajustado": true,
+   "frase": "Non-GAAP net income per share, diluted 0.09 0.07 0.29 0.19",
+   "frases": [
+    "Q3 GAAP operating margin improved approximately 2,040 bps year over year; non-GAAP operating margin of 10%, up approximately 230 bps and above high end of guidance"
+   ],
+   "evento": {
+    "simbolo": "ASAN",
+    "nome": "Asana, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 2207272006.490651,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 0.08,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
+  },
+  "MDB|2026-12-01": {
+   "detetado": "2026-12-01T21:08:01.731382+00:00",
+   "entregue": "2026-12-01T16:06:27-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-103126xex991xrelease.htm",
+   "eps": 1.76,
+   "ajustado": true,
+   "frase": "Non-GAAP net income per share, diluted 1.76 1.41 5.10 3.54",
+   "frases": [
+    "Income (loss) from operations - GAAP guidance $(9.7) to $(5.7) $28.0 to $32.0",
+    "Income (loss) from operations - non-GAAP guidance $171.7 to $175.7 $641.7 to $645.7",
+    "Net income per share - GAAP guidance $0.05 to $0.10 $1.34 to $1.39"
+   ],
+   "evento": {
+    "simbolo": "MDB",
+    "nome": "MongoDB, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 27107208746.5,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 1.61,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
+  },
+  "MRVL|2026-12-01": {
+   "detetado": "2026-12-01T21:08:01.731382+00:00",
+   "entregue": "2026-12-01T16:06:11-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+   "eps": 0.75,
+   "ajustado": false,
+   "frase": "· Q3 Diluted income per share: $0.75",
+   "frases": [
+    "$5.2 million above the mid-point of the Company’s guidance provided on August 27, 2026.",
+    "fiscal year 2031, we are targeting combined company non-GAAP EPS of over $35, meaningfully higher than our stand-alone target of over"
+   ],
+   "evento": {
+    "simbolo": "MRVL",
+    "nome": "Marvell Technology, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 138330011641.2416,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 1.1,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
+  },
+  "BOX|2026-12-01": {
+   "detetado": "2026-12-01T21:08:01.731382+00:00",
+   "entregue": "2026-12-01T16:05:15-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526483685/box-ex99_1.htm",
+   "eps": 0.44,
+   "ajustado": true,
+   "frase": "GAAP Net Income Per Share of $0.16 and Non-GAAP Net Income Per Share of $0.44",
+   "frases": [
+    "GAAP EPS guidance includes an expected year-over-year FX headwind of $0.08.",
+    "Non-GAAP EPS guidance includes an expected year-over-year FX headwind of $0.08 and an incremental headwind of $0.02 from higher expected weighted-average diluted shares outstanding."
+   ],
+   "evento": {
+    "simbolo": "BOX",
+    "nome": "Box, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 6267331352.510353,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 0.39,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
+  },
+  "NTAP|2026-12-01": {
+   "detetado": "2026-12-01T21:08:01.731382+00:00",
+   "entregue": "2026-12-01T16:05:15-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+   "eps": 2.84,
+   "ajustado": true,
+   "frase": "Second quarter GAAP earnings per share of $2.27; record non-GAAP earnings per share of $2.84",
+   "frases": [],
+   "evento": {
+    "simbolo": "NTAP",
+    "nome": "NetApp, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 35123647912.71576,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 2.61,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
