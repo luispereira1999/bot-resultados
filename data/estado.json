@@ -1098,6 +1098,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "CRDO|2026-12-01": {
+   "detetado": "2026-12-01T21:13:00.669371+00:00",
+   "entregue": "2026-12-01T16:11:31-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+   "eps": 1.36,
+   "ajustado": true,
+   "frase": "GAAP diluted net income per share of $0.80 and non-GAAP diluted net income per share of $1.36",
+   "frases": [],
+   "evento": {
+    "simbolo": "CRDO",
+    "nome": "Credo Technology Group Holding Ltd",
+    "mercado": "NASDAQ",
+    "capitalizacao": 22022325887.90976,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 1.28,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
