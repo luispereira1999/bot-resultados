@@ -1120,6 +1120,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "GTLB|2026-12-01": {
+   "detetado": "2026-12-01T21:15:05.790776+00:00",
+   "entregue": "2026-12-01T16:13:10-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm",
+   "eps": 0.24,
+   "ajustado": true,
+   "frase": "Non-GAAP Net income per share attributable to GitLab, diluted $ 0.24",
+   "frases": [],
+   "evento": {
+    "simbolo": "GTLB",
+    "nome": "GitLab Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 7932540251.693726,
+    "quando": "2026-12-01T21:00:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "AMC",
+    "eps_estimado": 0.2,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
