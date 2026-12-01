@@ -841,6 +841,28 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "NIO|2026-12-01": {
+   "detetado": "2026-12-01T11:07:39.913115+00:00",
+   "entregue": "2026-12-01T06:05:08-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1736541/000110465926132985/tm2630826d2_ex99-1.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "NIO",
+    "nome": "NIO Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 7241377956.434931,
+    "quando": "2026-12-01T13:30:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "BMO",
+    "eps_estimado": -0.03,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
