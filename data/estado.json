@@ -863,6 +863,28 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "CPRT|2026-12-01": {
+   "detetado": "2026-12-01T11:32:35.843917+00:00",
+   "entregue": "2026-12-01T06:30:40-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/cprt-ex99_1.htm",
+   "eps": 381.7,
+   "ajustado": true,
+   "frase": "operating income, non-GAAP net income attributable to Copart, Inc. and non-GAAP fully diluted earnings per share for the three months ended October 31, 2026 were $381.7",
+   "frases": [],
+   "evento": {
+    "simbolo": "CPRT",
+    "nome": "Copart, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 29597778317.970337,
+    "quando": "2026-12-01T13:30:00+00:00",
+    "dia": "2026-12-01",
+    "momento": "BMO",
+    "eps_estimado": 0.39,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
