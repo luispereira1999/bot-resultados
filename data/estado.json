@@ -1376,6 +1376,31 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "AEO|2026-12-02": {
+   "detetado": "2026-12-02T21:13:45.164276+00:00",
+   "entregue": "2026-12-02T16:11:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/919012/000119312526485200/aeo-ex99_1.htm",
+   "eps": 0.53,
+   "ajustado": true,
+   "frase": "Diluted earnings per share of $0.44 and adjusted diluted earnings per share of $0.53",
+   "frases": [
+    "Based on the strong start to the holiday season, fourth quarter outlook updated to high single digit comp growth and operating income guidance of $195 to $200 million",
+    "compares to operating income of $113 million last year and guidance of $110 to $115 million."
+   ],
+   "evento": {
+    "simbolo": "AEO",
+    "nome": "American Eagle Outfitters, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 3520715764.684492,
+    "quando": "2026-12-02T21:00:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "AMC",
+    "eps_estimado": 0.43,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
