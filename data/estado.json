@@ -1332,6 +1332,50 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "NTSK|2026-12-02": {
+   "detetado": "2026-12-02T21:11:34.492959+00:00",
+   "entregue": "2026-12-02T16:10:15-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-ex99_1.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "NTSK",
+    "nome": "Netskope, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 11571204898.668915,
+    "quando": "2026-12-02T21:00:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "AMC",
+    "eps_estimado": -0.03,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
+  },
+  "FIVE|2026-12-02": {
+   "detetado": "2026-12-02T21:11:34.492959+00:00",
+   "entregue": "2026-12-02T16:09:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/q32026fivebelowexhibit991.htm",
+   "eps": 1.55,
+   "ajustado": false,
+   "frase": "Q3 Diluted EPS of $1.55",
+   "frases": [],
+   "evento": {
+    "simbolo": "FIVE",
+    "nome": "Five Below, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 11450137964.083786,
+    "quando": "2026-12-02T21:00:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "AMC",
+    "eps_estimado": 0.26,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
