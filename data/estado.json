@@ -1253,6 +1253,26 @@
    "surpresa_pct": 130.76923076923077,
    "movimento_pct": -1.7294346,
    "alertado_em": "2026-12-02T12:07:17.329763+00:00"
+  },
+  "BNS|2026-12-02": {
+   "detetado": "2026-12-02T13:25:12.840494+00:00",
+   "entregue": "2026-12-02T08:23:26-05:00",
+   "url": null,
+   "eps": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "BNS",
+    "nome": "The Bank of Nova Scotia",
+    "mercado": "NYSE",
+    "capitalizacao": 102467280145.68031,
+    "quando": "2026-12-02T13:30:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "BMO",
+    "eps_estimado": 2.16,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "erro"
   }
  }
 }
