@@ -165,7 +165,8 @@
    "alerta_em": "2026-12-02T12:07:17.329763+00:00",
    "movimento_alerta_pct": -1.7294346,
    "tipo_alerta": "pre-market",
-   "antecipado": true
+   "antecipado": true,
+   "lembrete_venda": true
   }
  },
  "eu_eventos": [],
