@@ -1281,6 +1281,57 @@
     "surpresa_pct": null
    },
    "estado": "erro"
+  },
+  "SNOW|2026-12-02": {
+   "detetado": "2026-12-02T21:07:24.528836+00:00",
+   "entregue": "2026-12-02T16:06:39-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+   "eps": 0.57,
+   "ajustado": true,
+   "frase": "Non-GAAP net income per share attributable to Snowflake Inc. common stockholders—diluted $ 0.57",
+   "frases": [
+    "Product revenue (4) of $6,232 million, representing 39% year-over-year growth, up from previous guidance of $6,070 million, or 36% year-over-year growth",
+    "Non-GAAP operating margin (2) of 15.0%, up from previous guidance of 14.5%"
+   ],
+   "evento": {
+    "simbolo": "SNOW",
+    "nome": "Snowflake Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 105724452832.03125,
+    "quando": "2026-12-02T21:00:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "AMC",
+    "eps_estimado": 0.6,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
+  },
+  "CRM|2026-12-02": {
+   "detetado": "2026-12-02T21:07:24.528836+00:00",
+   "entregue": "2026-12-02T16:06:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+   "eps": 4.14,
+   "ajustado": true,
+   "frase": "GAAP diluted net income per share of $2.47, up 13% Y/Y and non-GAAP diluted net income per share of $4.14",
+   "frases": [
+    "Raises midpoint of FY27 revenue guidance by $75M, $175M in CC",
+    "“Reflecting our strong execution, we're raising the midpoint of our full-year revenue guidance by $75 million in nominal currency and $175 million in constant currency.",
+    "Raises midpoint of full year FY27 revenue guidance by $75M, $175M in CC, now expects full year FY27 revenue of $46.25 billion to $46.40 billion, up 11% - 12% Y/Y and approximately 11% in CC, including slightly above 3 points (\"pts\") Informatica contribution."
+   ],
+   "evento": {
+    "simbolo": "CRM",
+    "nome": "Salesforce, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 158081841506.958,
+    "quando": "2026-12-02T21:00:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "AMC",
+    "eps_estimado": 3.45,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
