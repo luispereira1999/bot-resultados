@@ -146,6 +146,19 @@
    "movimento_alerta_pct": 1.2461047,
    "tipo_alerta": "after-hours",
    "antecipado": true
+  },
+  "M|2026-12-02": {
+   "simbolo": "M",
+   "nome": "Macy's Inc",
+   "mercado": "NYSE",
+   "dia": "2026-12-02",
+   "quando": "2026-12-02T13:30:00+00:00",
+   "momento": "BMO",
+   "surpresa_pct": 130.76923076923077,
+   "alerta_em": "2026-12-02T12:07:17.329763+00:00",
+   "movimento_alerta_pct": -1.7294346,
+   "tipo_alerta": "pre-market",
+   "antecipado": true
   }
  },
  "eu_eventos": [],
@@ -1212,6 +1225,34 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "M|2026-12-02": {
+   "detetado": "2026-12-02T12:07:17.329763+00:00",
+   "entregue": "2026-12-02T07:04:48-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm",
+   "eps": 0.04,
+   "ajustado": true,
+   "frase": "In the third quarter of 2025, GAAP and Adjusted diluted EPS were $0.04",
+   "frases": [
+    "Macy’s, Inc. comparable sales 1 rose 1.0% exceeding guidance, with go-forward 1,2 comparable sales up 1.1%.",
+    "Macy’s, Inc. raised its full year 2026 outlook for comparable sales growth to 1.2% - 1.6% and Adjusted EBITDA as a percentage of revenue to 7.9% - 8.1%."
+   ],
+   "evento": {
+    "simbolo": "M",
+    "nome": "Macy's, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 6471957467.215771,
+    "quando": "2026-12-02T13:30:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "BMO",
+    "eps_estimado": -0.13,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "alertado",
+   "surpresa_pct": 130.76923076923077,
+   "movimento_pct": -1.7294346,
+   "alertado_em": "2026-12-02T12:07:17.329763+00:00"
   }
  }
 }
