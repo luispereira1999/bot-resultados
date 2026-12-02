@@ -1168,6 +1168,28 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "VFS|2026-12-02": {
+   "detetado": "2026-12-02T11:06:32.728043+00:00",
+   "entregue": "2026-12-02T06:00:23-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1913510/000118518526005719/vfsex99-1.htm",
+   "eps": -0.46,
+   "ajustado": false,
+   "frase": "Net loss per share (10,238 ) (11,661 ) (0.46 ) (26,481 ) (24,249 ) (0.95 )",
+   "frases": [],
+   "evento": {
+    "simbolo": "VFS",
+    "nome": "VinFast Auto Ltd.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 6503910040.865337,
+    "quando": "2026-12-02T13:30:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "BMO",
+    "eps_estimado": -0.47,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
