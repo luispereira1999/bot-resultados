@@ -1190,6 +1190,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "SIG|2026-12-02": {
+   "detetado": "2026-12-02T11:56:14.218481+00:00",
+   "entregue": "2026-12-02T06:55:39-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000290/fy27ex99112x02x26pressrele.htm",
+   "eps": 1.32,
+   "ajustado": true,
+   "frase": "Adjusted diluted EPS (3) of $1.32",
+   "frases": [],
+   "evento": {
+    "simbolo": "SIG",
+    "nome": "Signet Jewelers Limited",
+    "mercado": "NYSE",
+    "capitalizacao": 4137112773.4839783,
+    "quando": "2026-12-02T13:30:00+00:00",
+    "dia": "2026-12-02",
+    "momento": "BMO",
+    "eps_estimado": 0.85,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
