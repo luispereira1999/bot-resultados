@@ -1453,6 +1453,30 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "DG|2026-12-03": {
+   "detetado": "2026-12-03T11:55:42.333531+00:00",
+   "entregue": "2026-12-03T06:54:49-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/tm2630604d1_ex99.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [
+    "Diluted EPS guidance assumes an effective tax rate of approximately 24.5%"
+   ],
+   "evento": {
+    "simbolo": "DG",
+    "nome": "Dollar General Corporation",
+    "mercado": "NYSE",
+    "capitalizacao": 29412632058.64563,
+    "quando": "2026-12-03T13:30:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "BMO",
+    "eps_estimado": 0.93,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
