@@ -1515,6 +1515,32 @@
    "surpresa_pct": 31.196581196581196,
    "movimento_pct": 1.9932042,
    "alertado_em": "2026-12-03T12:02:06.768978+00:00"
+  },
+  "PVH|2026-12-03": {
+   "detetado": "2026-12-03T12:04:23.064813+00:00",
+   "entregue": "2026-12-03T07:03:01-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/ex99120263q8k.htm",
+   "eps": 2.87,
+   "ajustado": true,
+   "frase": "Diluted net income per common share (7) 2.87 2.83 8.58 7.63",
+   "frases": [
+    "Reaffirmed operating margin outlook of approximately 8.8% on a non-GAAP basis and raised the low end of previous full year EPS outlook to $11.95 to $12.10 on a non-GAAP basis; Slightly lowered full year revenue outlook to reflect a lower FX benefit and a…",
+    "With at least $100 million of net savings expected in 2027, we expect to offset the year-over-year impact on earnings from the absence of this year’s tariff refund benefit, and have a clear plan to build a stronger, more durable earnings base.”",
+    "◦ Revenue: decreased 1% to $2.272 billion compared to $2.294 billion in the prior year period, in line with guidance of a low single-digit decrease."
+   ],
+   "evento": {
+    "simbolo": "PVH",
+    "nome": "PVH Corp.",
+    "mercado": "NYSE",
+    "capitalizacao": 4354950028.709702,
+    "quando": "2026-12-03T13:30:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "BMO",
+    "eps_estimado": 2.54,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
