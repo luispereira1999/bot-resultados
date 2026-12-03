@@ -1407,6 +1407,30 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "DOO|2026-12-03": {
+   "detetado": "2026-12-03T11:05:25.370589+00:00",
+   "entregue": "2026-12-03T06:02:12-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748797/000119312526485845/d138346dex991.htm",
+   "eps": 0.84,
+   "ajustado": true,
+   "frase": "Normalized diluted earnings per share [1][2] of $0.84",
+   "frases": [
+    "Issuing revised full-year guidance of approximately $9.6 billion in revenues and approximately $4.25 in Normalized"
+   ],
+   "evento": {
+    "simbolo": "DOO",
+    "nome": "BRP Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 4411318724.0,
+    "quando": "2026-12-03T13:30:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "BMO",
+    "eps_estimado": 0.76,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
