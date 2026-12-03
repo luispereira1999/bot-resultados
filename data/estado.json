@@ -196,7 +196,8 @@
    "alerta_em": "2026-12-03T12:02:06.768978+00:00",
    "movimento_alerta_pct": 1.9932042,
    "tipo_alerta": "pre-market",
-   "antecipado": true
+   "antecipado": true,
+   "lembrete_venda": true
   },
   "DOO|2026-12-03": {
    "simbolo": "DOO",
@@ -209,7 +210,8 @@
    "alerta_em": "2026-12-03T12:38:03.080449+00:00",
    "movimento_alerta_pct": 0.0,
    "tipo_alerta": "pre-market",
-   "antecipado": true
+   "antecipado": true,
+   "lembrete_venda": true
   }
  },
  "eu_eventos": [],
