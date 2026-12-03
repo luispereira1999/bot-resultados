@@ -1686,6 +1686,50 @@
     "surpresa_pct": null
    },
    "estado": "sem estimativa"
+  },
+  "AGX|2026-12-03": {
+   "detetado": "2026-12-03T21:06:54.342136+00:00",
+   "entregue": "2026-12-03T16:05:33-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+   "eps": 4.35,
+   "ajustado": false,
+   "frase": "For the quarter ended October 31, 2026, Argan achieved net income of $61.4 million, or $4.35 per diluted share",
+   "frases": [],
+   "evento": {
+    "simbolo": "AGX",
+    "nome": "Argan, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 4434412263.697632,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 3.2,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
+  },
+  "VEEV|2026-12-03": {
+   "detetado": "2026-12-03T21:06:54.342136+00:00",
+   "entregue": "2026-12-03T16:05:19-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/veev-20261031xex991.htm",
+   "eps": 1.82,
+   "ajustado": true,
+   "frase": "Net Income per Share and Non-GAAP Net Income per Share : (1) For the third quarter, fully diluted net income per share was $1.82",
+   "frases": [],
+   "evento": {
+    "simbolo": "VEEV",
+    "nome": "Veeva Systems Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 43270140162.5,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 2.34,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
