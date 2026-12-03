@@ -1581,6 +1581,26 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "VSXY|2026-12-03": {
+   "detetado": "2026-12-03T12:33:56.445089+00:00",
+   "entregue": "2026-12-03T07:31:54-05:00",
+   "url": null,
+   "eps": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "VSXY",
+    "nome": "Victoria's Secret & Co.",
+    "mercado": "NYSE",
+    "capitalizacao": 7707598869.491524,
+    "quando": "2026-12-03T13:30:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "BMO",
+    "eps_estimado": -0.59,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "erro"
   }
  }
 }
