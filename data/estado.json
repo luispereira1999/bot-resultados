@@ -1639,6 +1639,50 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "BF-B|2026-12-03": {
+   "detetado": "2026-12-03T13:03:27.262275+00:00",
+   "entregue": "2026-12-03T08:02:34-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/fy27_q2xer-wdataevergreen.htm",
+   "eps": 0.48,
+   "ajustado": false,
+   "frase": "orted operating income increased 1% to $308 million (+1% on an organic basis) and diluted earnings per share increased 2% to $0.48",
+   "frases": [],
+   "evento": {
+    "simbolo": "BF-B",
+    "nome": "Brown-Forman Corporation",
+    "mercado": "NYSE",
+    "capitalizacao": 13357539034.218521,
+    "quando": "2026-12-03T13:30:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "BMO",
+    "eps_estimado": 0.46,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
+  },
+  "BF-A|2026-12-03": {
+   "detetado": "2026-12-03T13:03:27.262275+00:00",
+   "entregue": "2026-12-03T08:02:34-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/fy27_q2xer-wdataevergreen.htm",
+   "eps": 0.48,
+   "ajustado": false,
+   "frase": "orted operating income increased 1% to $308 million (+1% on an organic basis) and diluted earnings per share increased 2% to $0.48",
+   "frases": [],
+   "evento": {
+    "simbolo": "BF-A",
+    "nome": "Brown-Forman Corporation",
+    "mercado": "NYSE",
+    "capitalizacao": 13687920989.941435,
+    "quando": "2026-12-03T13:30:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "BMO",
+    "eps_estimado": null,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem estimativa"
   }
  }
 }
