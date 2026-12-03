@@ -1541,6 +1541,30 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "KR|2026-12-03": {
+   "detetado": "2026-12-03T12:06:28.079109+00:00",
+   "entregue": "2026-12-03T07:04:21-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+   "eps": 1.23,
+   "ajustado": true,
+   "frase": "Adjusted EPS of $1.23",
+   "frases": [
+    "EPS guidance to $5.20 to $5.35, primarily reflecting lower LIFO expectations."
+   ],
+   "evento": {
+    "simbolo": "KR",
+    "nome": "The Kroger Co.",
+    "mercado": "NYSE",
+    "capitalizacao": 39534009019.86694,
+    "quando": "2026-12-03T13:30:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "BMO",
+    "eps_estimado": 1.03,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
