@@ -238,6 +238,19 @@
    "movimento_alerta_pct": 0.45432478,
    "tipo_alerta": "after-hours",
    "antecipado": true
+  },
+  "TTAN|2026-12-03": {
+   "simbolo": "TTAN",
+   "nome": "ServiceTitan, Inc.",
+   "mercado": "NASDAQ",
+   "dia": "2026-12-03",
+   "quando": "2026-12-03T21:00:00+00:00",
+   "momento": "AMC",
+   "surpresa_pct": 34.615384615384606,
+   "alerta_em": "2026-12-03T21:22:37.783622+00:00",
+   "movimento_alerta_pct": -1.4301691,
+   "tipo_alerta": "after-hours",
+   "antecipado": true
   }
  },
  "eu_eventos": [],
@@ -1827,7 +1840,10 @@
     "eps_real": null,
     "surpresa_pct": null
    },
-   "estado": "a seguir"
+   "estado": "alertado",
+   "surpresa_pct": 34.615384615384606,
+   "movimento_pct": -1.4301691,
+   "alertado_em": "2026-12-03T21:22:37.783622+00:00"
   },
   "GWRE|2026-12-03": {
    "detetado": "2026-12-03T21:11:13.708477+00:00",
