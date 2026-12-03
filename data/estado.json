@@ -1840,6 +1840,52 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "S|2026-12-03": {
+   "detetado": "2026-12-03T21:13:32.804052+00:00",
+   "entregue": "2026-12-03T16:12:01-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm",
+   "eps": 0.11,
+   "ajustado": true,
+   "frase": "Non-GAAP diluted earnings per share was $0.11",
+   "frases": [],
+   "evento": {
+    "simbolo": "S",
+    "nome": "SentinelOne, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 9247664932.473839,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 0.09,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
+  },
+  "IOT|2026-12-03": {
+   "detetado": "2026-12-03T21:13:32.804052+00:00",
+   "entregue": "2026-12-03T16:11:42-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+   "eps": 0.24,
+   "ajustado": true,
+   "frase": "Non-GAAP net income per share, diluted $ 0.24",
+   "frases": [
+    "(1) Currency impact to revenue guidance is expected to be a $2 million negative impact for Q4 FY2027 and a $7 million positive impact for FY2027."
+   ],
+   "evento": {
+    "simbolo": "IOT",
+    "nome": "Samsara Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 24519289475.336155,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 0.19,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
