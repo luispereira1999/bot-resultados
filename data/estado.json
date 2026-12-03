@@ -1431,6 +1431,28 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "RY|2026-12-03": {
+   "detetado": "2026-12-03T11:22:24.063371+00:00",
+   "entregue": "2026-12-03T06:20:59-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485872/d103278dex991.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "RY",
+    "nome": "Royal Bank of Canada",
+    "mercado": "NYSE",
+    "capitalizacao": 260826565681.7111,
+    "quando": "2026-12-03T13:30:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "BMO",
+    "eps_estimado": 4.15,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
