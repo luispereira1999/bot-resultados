@@ -212,6 +212,19 @@
    "tipo_alerta": "pre-market",
    "antecipado": true,
    "lembrete_venda": true
+  },
+  "ULTA|2026-12-03": {
+   "simbolo": "ULTA",
+   "nome": "Ulta Beauty, Inc.",
+   "mercado": "NASDAQ",
+   "dia": "2026-12-03",
+   "quando": "2026-12-03T21:00:00+00:00",
+   "momento": "AMC",
+   "surpresa_pct": 28.260869565217412,
+   "alerta_em": "2026-12-03T21:09:05.015505+00:00",
+   "movimento_alerta_pct": 1.9716048,
+   "tipo_alerta": "after-hours",
+   "antecipado": true
   }
  },
  "eu_eventos": [],
@@ -1730,6 +1743,78 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "ULTA|2026-12-03": {
+   "detetado": "2026-12-03T21:09:05.015505+00:00",
+   "entregue": "2026-12-03T16:07:20-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
+   "eps": 5.9,
+   "ajustado": false,
+   "frase": "● Diluted EPS increased 14.8% to $5.90",
+   "frases": [],
+   "evento": {
+    "simbolo": "ULTA",
+    "nome": "Ulta Beauty, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 27212992939.891785,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 4.6,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "alertado",
+   "surpresa_pct": 28.260869565217412,
+   "movimento_pct": 1.9716048,
+   "alertado_em": "2026-12-03T21:09:05.015505+00:00"
+  },
+  "DOCU|2026-12-03": {
+   "detetado": "2026-12-03T21:09:05.015505+00:00",
+   "entregue": "2026-12-03T16:06:45-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+   "eps": 1.25,
+   "ajustado": true,
+   "frase": "▪ Non-GAAP net income per diluted share was $1.25",
+   "frases": [
+    "[1] Excluding the impact of foreign currency exchange rates on year-over-year guided revenue growth, revenue guidance range would be approximately 0.5% points lower for the quarter ending January 31, 2027 and 1.1% points lower for the fiscal year ending…",
+    "[2] We expect that IAM will represent approximately 19% to 20% of total ARR exiting Q4 of fiscal 2027."
+   ],
+   "evento": {
+    "simbolo": "DOCU",
+    "nome": "DocuSign, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 14339156345.592407,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 1.18,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
+  },
+  "TTAN|2026-12-03": {
+   "detetado": "2026-12-03T21:09:05.015505+00:00",
+   "entregue": "2026-12-03T16:06:17-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000122/ttan-20261203xexx991.htm",
+   "eps": 0.35,
+   "ajustado": true,
+   "frase": "Non-GAAP net income per share, diluted $ 0.35",
+   "frases": [],
+   "evento": {
+    "simbolo": "TTAN",
+    "nome": "ServiceTitan, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 6880090812.520332,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 0.26,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
