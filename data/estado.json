@@ -225,6 +225,19 @@
    "movimento_alerta_pct": 1.9716048,
    "tipo_alerta": "after-hours",
    "antecipado": true
+  },
+  "IOT|2026-12-03": {
+   "simbolo": "IOT",
+   "nome": "Samsara Inc.",
+   "mercado": "NYSE",
+   "dia": "2026-12-03",
+   "quando": "2026-12-03T21:00:00+00:00",
+   "momento": "AMC",
+   "surpresa_pct": 26.315789473684205,
+   "alerta_em": "2026-12-03T21:15:43.887026+00:00",
+   "movimento_alerta_pct": 0.45432478,
+   "tipo_alerta": "after-hours",
+   "antecipado": true
   }
  },
  "eu_eventos": [],
@@ -1878,6 +1891,33 @@
     "nome": "Samsara Inc.",
     "mercado": "NYSE",
     "capitalizacao": 24519289475.336155,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 0.19,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "alertado",
+   "surpresa_pct": 26.315789473684205,
+   "movimento_pct": 0.45432478,
+   "alertado_em": "2026-12-03T21:15:43.887026+00:00"
+  },
+  "PATH|2026-12-03": {
+   "detetado": "2026-12-03T21:15:43.887026+00:00",
+   "entregue": "2026-12-03T16:13:11-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm",
+   "eps": 0.21,
+   "ajustado": true,
+   "frase": "Non-GAAP net income per share, diluted $ 0.21",
+   "frases": [
+    "“We are pleased with our execution in the quarter, exceeding guidance across all metrics, delivering revenue and ARR growth of 12% and expanding non-GAAP operating margin by more than 700 basis points year-over-year,” said Hitesh Ramani, UiPath Chief…"
+   ],
+   "evento": {
+    "simbolo": "PATH",
+    "nome": "UiPath, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 5959412320.6005125,
     "quando": "2026-12-03T21:00:00+00:00",
     "dia": "2026-12-03",
     "momento": "AMC",
