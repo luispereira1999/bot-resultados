@@ -1942,6 +1942,28 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "COO|2026-12-03": {
+   "detetado": "2026-12-03T21:26:49.679938+00:00",
+   "entregue": "2026-12-03T16:25:48-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
+   "eps": 1.08,
+   "ajustado": true,
+   "frase": "Fourth quarter 2026 non-GAAP diluted EPS of $1.08",
+   "frases": [],
+   "evento": {
+    "simbolo": "COO",
+    "nome": "The Cooper Companies, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 10987172655.196838,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 1.07,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
