@@ -1815,6 +1815,31 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "GWRE|2026-12-03": {
+   "detetado": "2026-12-03T21:11:13.708477+00:00",
+   "entregue": "2026-12-03T16:09:56-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm",
+   "eps": 0.9,
+   "ajustado": true,
+   "frase": "Non-GAAP net income (loss) per share – diluted $ 0.90",
+   "frases": [
+    "Operating cash flow between $339 million and $359 million, or $445 million and $465 million on an adjusted basis, which excludes approximately $42 million of acquisition-related expenses and $64 million of debt-related cash outlays and foregone interest…",
+    "Based on that timing, Guidewire’s preliminary estimate is that the acquisition will increase fiscal year 2027 ending ARR by approximately $85 million and total revenue by approximately $50 million, decrease non-GAAP operating income by approximately $15…"
+   ],
+   "evento": {
+    "simbolo": "GWRE",
+    "nome": "Guidewire Software, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 12508710702.572632,
+    "quando": "2026-12-03T21:00:00+00:00",
+    "dia": "2026-12-03",
+    "momento": "AMC",
+    "eps_estimado": 0.72,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
