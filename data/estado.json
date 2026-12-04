@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "CRWD|2026-11-23": "2026-11-23T13:35:23.170473+00:00",
-  "ZS|2026-11-23": "2026-11-23T13:35:23.170473+00:00",
-  "AMTM|2026-11-23": "2026-11-24T01:34:52.372270+00:00",
-  "SMTC|2026-11-23": "2026-11-24T01:34:52.372270+00:00",
-  "J|2026-11-23": "2026-11-24T01:34:52.372270+00:00",
-  "A|2026-11-23": "2026-11-24T01:34:52.372270+00:00",
-  "HPE|2026-11-23": "2026-11-24T01:34:52.372270+00:00",
-  "SYM|2026-11-23": "2026-11-24T01:34:52.372270+00:00",
-  "CENT|2026-11-23": "2026-11-24T01:34:52.372270+00:00",
-  "CENTA|2026-11-23": "2026-11-24T01:34:52.372270+00:00",
-  "DAC|2026-11-23": "2026-11-24T02:22:37.263120+00:00",
   "CMBT|2026-11-24": "2026-11-24T10:37:03.967268+00:00",
   "SJM|2026-11-24": "2026-11-24T13:38:23.309743+00:00",
   "BBY|2026-11-24": "2026-11-24T13:38:23.309743+00:00",
@@ -36,7 +25,6 @@
   "BZ|2026-11-25": "2026-11-25T13:38:59.550074+00:00",
   "DE|2026-11-25": "2026-11-25T13:38:59.550074+00:00",
   "GDS|2026-11-25": "2026-11-25T19:52:18.452697+00:00",
-  "IESC|2026-11-23": "2026-11-26T16:35:03.271805+00:00",
   "KC|2026-11-24": "2026-11-27T14:32:02.768092+00:00",
   "CHA|2026-11-30": "2026-11-30T13:34:59.314353+00:00",
   "BMA|2026-11-27": "2026-11-30T13:34:59.314353+00:00",
@@ -80,32 +68,6 @@
   "CM|2026-12-03": "2026-12-03T16:36:52.479170+00:00"
  },
  "positivos": {
-  "CENTA|2026-11-23": {
-   "simbolo": "CENTA",
-   "nome": "Central Garden & Pet Company",
-   "mercado": "NASDAQ",
-   "dia": "2026-11-23",
-   "quando": "2026-11-23T21:02:00+00:00",
-   "momento": "AMC",
-   "surpresa_pct": 31.59,
-   "alerta_em": "2026-11-24T01:34:52.372270+00:00",
-   "movimento_alerta_pct": -1.8995564,
-   "tipo_alerta": "after-hours",
-   "antecipado": false
-  },
-  "DAC|2026-11-23": {
-   "simbolo": "DAC",
-   "nome": "Danaos Corporation",
-   "mercado": "NYSE",
-   "dia": "2026-11-23",
-   "quando": "2026-11-23T21:30:00+00:00",
-   "momento": "AMC",
-   "surpresa_pct": 36.54,
-   "alerta_em": "2026-11-24T02:22:37.263120+00:00",
-   "movimento_alerta_pct": 0.0,
-   "tipo_alerta": "after-hours",
-   "antecipado": false
-  },
   "DELL|2026-11-24": {
    "simbolo": "DELL",
    "nome": "Dell Technologies Inc.",
@@ -254,216 +216,11 @@
   }
  },
  "eu_eventos": [],
- "eu_atualizado": "2026-12-03",
+ "eu_atualizado": "2026-12-04",
  "ultimo_resumo_manha": "2026-12-03",
  "ultimo_resumo_premarket": "2026-12-03",
  "ultima_revisao": "2026-12-03",
  "sec": {
-  "CDLR|2026-11-23": {
-   "detetado": "2026-11-23T11:18:46.967957+00:00",
-   "entregue": "2026-11-23T06:16:29-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000014/cadelerq32026.htm",
-   "eps": null,
-   "ajustado": false,
-   "frase": null,
-   "frases": [
-    "million in the first nine months of 2026 , EUR 116 million lower",
-    "On 10 July 2026, Cadeler announced the signing of an EIFO-backed green term loan facility of EUR 247 million to fund the delivery of Wind Apex, expected in Q2 2027."
-   ],
-   "evento": {
-    "simbolo": "CDLR",
-    "nome": "Cadeler plc",
-    "mercado": "NYSE",
-    "capitalizacao": 2263928783.757144,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": 0.18,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "sem EPS"
-  },
-  "SYM|2026-11-23": {
-   "detetado": "2026-11-23T21:03:29.030453+00:00",
-   "entregue": "2026-11-23T16:02:02-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "SYM",
-    "nome": "Symbotic Inc.",
-    "mercado": "NASDAQ",
-    "capitalizacao": 4540373280.857368,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": 0.16,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
-  "A|2026-11-23": {
-   "detetado": "2026-11-23T21:07:36.195008+00:00",
-   "entregue": "2026-11-23T16:06:20-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "A",
-    "nome": "Agilent Technologies, Inc.",
-    "mercado": "NYSE",
-    "capitalizacao": 49763260470.85855,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": 1.73,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
-  "ZM|2026-11-23": {
-   "detetado": "2026-11-23T21:07:36.195008+00:00",
-   "entregue": "2026-11-23T16:05:46-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "ZM",
-    "nome": "Zoom Communications, Inc.",
-    "mercado": "NASDAQ",
-    "capitalizacao": 25172179768.47146,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": 1.5,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
-  "J|2026-11-23": {
-   "detetado": "2026-11-23T21:11:40.875816+00:00",
-   "entregue": "2026-11-23T16:10:11-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "J",
-    "nome": "Jacobs Solutions Inc.",
-    "mercado": "NYSE",
-    "capitalizacao": 18663863446.456604,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": 2.12,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
-  "HPE|2026-11-23": {
-   "detetado": "2026-11-23T21:13:49.605425+00:00",
-   "entregue": "2026-11-23T16:12:08-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "HPE",
-    "nome": "Hewlett Packard Enterprise Company",
-    "mercado": "NYSE",
-    "capitalizacao": 64083364231.775505,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": 1.29,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
-  "SMTC|2026-11-23": {
-   "detetado": "2026-11-23T21:18:00.592443+00:00",
-   "entregue": "2026-11-23T16:15:49-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "SMTC",
-    "nome": "Semtech Corporation",
-    "mercado": "NASDAQ",
-    "capitalizacao": 9708664758.857117,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": 1.13,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
-  "CENT|2026-11-23": {
-   "detetado": "2026-11-23T21:18:00.592443+00:00",
-   "entregue": "2026-11-23T16:15:38-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "CENT",
-    "nome": "Central Garden & Pet Company",
-    "mercado": "NASDAQ",
-    "capitalizacao": 2780989148.241745,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": -0.06,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
-  "CENTA|2026-11-23": {
-   "detetado": "2026-11-23T21:18:00.592443+00:00",
-   "entregue": "2026-11-23T16:15:38-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "CENTA",
-    "nome": "Central Garden & Pet Company",
-    "mercado": "NASDAQ",
-    "capitalizacao": 2405433560.241745,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": -0.06,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
-  "AMTM|2026-11-23": {
-   "detetado": "2026-11-23T21:40:19.763982+00:00",
-   "entregue": "2026-11-23T16:39:11-05:00",
-   "url": null,
-   "eps": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "AMTM",
-    "nome": "Amentum Holdings, Inc.",
-    "mercado": "NYSE",
-    "capitalizacao": 5041722441.257948,
-    "quando": "2026-11-23T21:00:00+00:00",
-    "dia": "2026-11-23",
-    "momento": "AMC",
-    "eps_estimado": 0.66,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "erro"
-  },
   "BWLP|2026-11-24": {
    "detetado": "2026-11-24T11:07:34.286154+00:00",
    "entregue": "2026-11-24T06:03:10-05:00",
