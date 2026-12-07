@@ -1175,6 +1175,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "KEN|2026-12-07": {
+   "detetado": "2026-12-07T11:06:30.731902+00:00",
+   "entregue": "2026-12-07T06:02:42-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1611005/000117891326005540/exhibit_99-1.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "KEN",
+    "nome": "Kenon Holdings Ltd.",
+    "mercado": "NYSE",
+    "capitalizacao": 3369329140.846649,
+    "quando": "2026-12-07T21:00:00+00:00",
+    "dia": "2026-12-07",
+    "momento": "AMC",
+    "eps_estimado": null,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
