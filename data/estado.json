@@ -1197,6 +1197,28 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "TOL|2026-12-07": {
+   "detetado": "2026-12-07T21:42:24.516330+00:00",
+   "entregue": "2026-12-07T16:39:50-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
+   "eps": 4.11,
+   "ajustado": false,
+   "frase": "Diluted earnings 4.11 4.58 11.94 13.49",
+   "frases": [],
+   "evento": {
+    "simbolo": "TOL",
+    "nome": "Toll Brothers, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 13347493512.420654,
+    "quando": "2026-12-07T21:00:00+00:00",
+    "dia": "2026-12-07",
+    "momento": "AMC",
+    "eps_estimado": 4.85,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
