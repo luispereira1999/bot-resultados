@@ -1614,6 +1614,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "NAVN|2026-12-08": {
+   "detetado": "2026-12-08T21:25:20.306863+00:00",
+   "entregue": "2026-12-08T16:24:26-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
+   "eps": 0.16,
+   "ajustado": true,
+   "frase": "Non-GAAP net income (loss) per share attributable to common stockholders, diluted $ 0.16",
+   "frases": [],
+   "evento": {
+    "simbolo": "NAVN",
+    "nome": "Navan, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 7486801673.75,
+    "quando": "2026-12-08T21:00:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "AMC",
+    "eps_estimado": 0.12,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
