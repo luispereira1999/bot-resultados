@@ -1267,6 +1267,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "AZO|2026-12-08": {
+   "detetado": "2026-12-08T11:56:49.002293+00:00",
+   "entregue": "2026-12-08T06:55:17-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/exh_991.htm",
+   "eps": 37.51,
+   "ajustado": false,
+   "frase": "Domestic Same Store Sales Increase 3.5%; 1st Quarter EPS of $37.51",
+   "frases": [],
+   "evento": {
+    "simbolo": "AZO",
+    "nome": "AutoZone, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 52098348420.48779,
+    "quando": "2026-12-08T13:30:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "BMO",
+    "eps_estimado": 35.14,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
