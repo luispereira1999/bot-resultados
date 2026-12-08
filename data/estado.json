@@ -1658,6 +1658,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "GME|2026-12-08": {
+   "detetado": "2026-12-08T21:55:08.082759+00:00",
+   "entregue": "2026-12-08T16:52:57-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/a991-fy26q3earningsrelease.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "GME",
+    "nome": "GameStop Corp.",
+    "mercado": "NYSE",
+    "capitalizacao": 12819370078.919258,
+    "quando": "2026-12-08T10:00:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "BMO",
+    "eps_estimado": 0.2,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
