@@ -1563,6 +1563,32 @@
    "surpresa_pct": 21.428571428571423,
    "movimento_pct": 0.040527068,
    "alertado_em": "2026-12-08T21:08:46.666953+00:00"
+  },
+  "LULU|2026-12-08": {
+   "detetado": "2026-12-08T21:10:51.117679+00:00",
+   "entregue": "2026-12-08T16:08:38-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+   "eps": 1.74,
+   "ajustado": false,
+   "frase": "Diluted earnings per share were $1.74",
+   "frases": [
+    "It is expected that this will result in certain inventory provisions, asset impairments, and employee severance costs in the fourth quarter of 2026 totaling approximately $30 million to $35 million.",
+    "For the fourth quarter of 2026, the Company expects net revenue to be in the range of $3.030 billion to $3.130 billion, representing a decline of 14% to 17%.",
+    "For 2026, the Company now expects net revenue to be in the range of $10.260 billion to $10.360 billion, representing a decline of 7% to 8%."
+   ],
+   "evento": {
+    "simbolo": "LULU",
+    "nome": "lululemon athletica inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 11114661510.518143,
+    "quando": "2026-12-08T21:00:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "AMC",
+    "eps_estimado": 2.21,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
