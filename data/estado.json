@@ -1385,6 +1385,28 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "SAIL|2026-12-08": {
+   "detetado": "2026-12-08T12:11:32.578582+00:00",
+   "entregue": "2026-12-08T07:10:13-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+   "eps": 0.08,
+   "ajustado": true,
+   "frase": "Adjusted EPS, diluted 0.08 0.08 0.22 0.15",
+   "frases": [],
+   "evento": {
+    "simbolo": "SAIL",
+    "nome": "SailPoint, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 13456387015.581596,
+    "quando": "2026-12-08T13:30:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "BMO",
+    "eps_estimado": 0.08,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
