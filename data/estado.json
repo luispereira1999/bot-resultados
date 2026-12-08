@@ -1589,6 +1589,31 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "SNPS|2026-12-08": {
+   "detetado": "2026-12-08T21:21:13.801478+00:00",
+   "entregue": "2026-12-08T16:19:16-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm",
+   "eps": 0.84,
+   "ajustado": false,
+   "frase": "Diluted net income per share 0.84 2.39 4.11 8.04",
+   "frases": [
+    "$9.774 billion, exceeding high-end of guidance.",
+    "year-over-year (YoY); expecting fiscal year 2027 revenue of $11.150 billion at the midpoint, consistent with guidance provided at Investor Day."
+   ],
+   "evento": {
+    "simbolo": "SNPS",
+    "nome": "Synopsys, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 80473975351.19128,
+    "quando": "2026-12-08T21:00:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "AMC",
+    "eps_estimado": 4.13,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
