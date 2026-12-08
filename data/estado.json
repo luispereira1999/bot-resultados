@@ -158,6 +158,19 @@
    "movimento_alerta_pct": 0.082213975,
    "tipo_alerta": "pre-market",
    "antecipado": true
+  },
+  "CNM|2026-12-08": {
+   "simbolo": "CNM",
+   "nome": "Core & Main, Inc.",
+   "mercado": "NYSE",
+   "dia": "2026-12-08",
+   "quando": "2026-12-08T13:30:00+00:00",
+   "momento": "BMO",
+   "surpresa_pct": 28.169014084507054,
+   "alerta_em": "2026-12-08T12:32:36.481346+00:00",
+   "movimento_alerta_pct": 0.9316786,
+   "tipo_alerta": "pre-market",
+   "antecipado": true
   }
  },
  "eu_eventos": [],
@@ -1423,6 +1436,31 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "CNM|2026-12-08": {
+   "detetado": "2026-12-08T12:32:36.481346+00:00",
+   "entregue": "2026-12-08T07:31:04-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856525/000185652526000099/cnmq32026earningspressrele.htm",
+   "eps": 0.91,
+   "ajustado": true,
+   "frase": "Adjusted Diluted Earnings Per Share (Non-GAAP) incre ased 2.2% to $0.91",
+   "frases": [],
+   "evento": {
+    "simbolo": "CNM",
+    "nome": "Core & Main, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 6975296294.946167,
+    "quando": "2026-12-08T13:30:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "BMO",
+    "eps_estimado": 0.71,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "alertado",
+   "surpresa_pct": 28.169014084507054,
+   "movimento_pct": 0.9316786,
+   "alertado_em": "2026-12-08T12:32:36.481346+00:00"
   }
  }
 }
