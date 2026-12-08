@@ -1241,6 +1241,32 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "KFY|2026-12-08": {
+   "detetado": "2026-12-08T11:52:35.033217+00:00",
+   "entregue": "2026-12-08T06:51:25-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000042/kfy-20261031xex991q2fy27seq.htm",
+   "eps": 1.42,
+   "ajustado": true,
+   "frase": "▪ Diluted earnings per share are $0.80 and adjusted diluted earnings per share are $1.42",
+   "frases": [
+    "▪ Q3 FY’27 fee revenue is expected to be in the range of $885 million and $915 million;",
+    "▪ Q3 FY’27 Adjusted EBITDA margin is expected to be in the range of 17.4% to 17.5%, and",
+    "▪ Q3 FY’27 Adjusted diluted earnings per share is expected to be in the range from $1.30 to $1.40."
+   ],
+   "evento": {
+    "simbolo": "KFY",
+    "nome": "Korn Ferry",
+    "mercado": "NYSE",
+    "capitalizacao": 3940785990.8804398,
+    "quando": "2026-12-08T13:30:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "BMO",
+    "eps_estimado": 1.36,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
