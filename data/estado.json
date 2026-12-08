@@ -1636,6 +1636,28 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "CASY|2026-12-08": {
+   "detetado": "2026-12-08T21:32:11.817721+00:00",
+   "entregue": "2026-12-08T16:30:23-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/q2fy2027earningspressrelea.htm",
+   "eps": 5.95,
+   "ajustado": false,
+   "frase": "Diluted EPS of $5.95",
+   "frases": [],
+   "evento": {
+    "simbolo": "CASY",
+    "nome": "Casey's General Stores, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 26629800323.5,
+    "quando": "2026-12-08T21:00:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "AMC",
+    "eps_estimado": 5.73,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
