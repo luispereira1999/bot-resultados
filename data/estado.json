@@ -1501,6 +1501,30 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "AVAV|2026-12-08": {
+   "detetado": "2026-12-08T21:06:38.301425+00:00",
+   "entregue": "2026-12-08T16:03:59-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [
+    "For fiscal year 2027, the Company now expects revenue of between $2.175 billion and $2.275 billion, net income of between $38 million and $54 million, non-GAAP adjusted EBITDA of between $315 million and $335 million, earnings per diluted share of between…"
+   ],
+   "evento": {
+    "simbolo": "AVAV",
+    "nome": "AeroVironment, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 5321181695.965485,
+    "quando": "2026-12-08T21:00:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "AMC",
+    "eps_estimado": 0.42,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
