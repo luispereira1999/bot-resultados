@@ -1289,6 +1289,54 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "SUNB|2026-12-08": {
+   "detetado": "2026-12-08T12:05:08.637917+00:00",
+   "entregue": "2026-12-08T07:03:20-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/sunbeltpressrelease-q2fy27.htm",
+   "eps": 1.42,
+   "ajustado": true,
+   "frase": "Adjusted earnings per share increased 16.4% to $1.42",
+   "frases": [
+    "For the full fiscal year 2027, the Company will therefore amortize all remaining amounts and expects to recognize a total incremental charge of $78 million, including the amount recognized in the quarter."
+   ],
+   "evento": {
+    "simbolo": "SUNB",
+    "nome": "Sunbelt Rentals Holdings, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 33043441043.979355,
+    "quando": "2026-12-08T13:30:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "BMO",
+    "eps_estimado": 1.27,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
+  },
+  "UNFI|2026-12-08": {
+   "detetado": "2026-12-08T12:05:08.637917+00:00",
+   "entregue": "2026-12-08T07:02:53-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi1q27-earningsrelease.htm",
+   "eps": 0.81,
+   "ajustado": true,
+   "frase": "Adjusted EPS (1) increased 44.6% to $0.81",
+   "frases": [
+    "The outlook for Adjusted EPS reflects a tax rate of 27%."
+   ],
+   "evento": {
+    "simbolo": "UNFI",
+    "nome": "United Natural Foods, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 2921586033.733841,
+    "quando": "2026-12-08T13:30:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "BMO",
+    "eps_estimado": 0.68,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
