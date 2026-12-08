@@ -168,7 +168,8 @@
    "alerta_em": "2026-12-08T12:13:40.615338+00:00",
    "movimento_alerta_pct": 0.082213975,
    "tipo_alerta": "pre-market",
-   "antecipado": true
+   "antecipado": true,
+   "lembrete_venda": true
   },
   "SUNB|2026-12-08": {
    "simbolo": "SUNB",
@@ -181,7 +182,8 @@
    "alerta_em": "2026-12-08T12:35:05.379940+00:00",
    "movimento_alerta_pct": 1.1967462,
    "tipo_alerta": "pre-market",
-   "antecipado": true
+   "antecipado": true,
+   "lembrete_venda": true
   }
  },
  "eu_eventos": [],
