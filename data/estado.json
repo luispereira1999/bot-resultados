@@ -184,6 +184,19 @@
    "tipo_alerta": "pre-market",
    "antecipado": true,
    "lembrete_venda": true
+  },
+  "BRZE|2026-12-08": {
+   "simbolo": "BRZE",
+   "nome": "Braze, Inc.",
+   "mercado": "NASDAQ",
+   "dia": "2026-12-08",
+   "quando": "2026-12-08T21:00:00+00:00",
+   "momento": "AMC",
+   "surpresa_pct": 21.428571428571423,
+   "alerta_em": "2026-12-08T21:08:46.666953+00:00",
+   "movimento_alerta_pct": 0.040527068,
+   "tipo_alerta": "after-hours",
+   "antecipado": true
   }
  },
  "eu_eventos": [],
@@ -1525,6 +1538,31 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "BRZE|2026-12-08": {
+   "detetado": "2026-12-08T21:08:46.666953+00:00",
+   "entregue": "2026-12-08T16:07:56-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/a20261031-brazeincxq327ear.htm",
+   "eps": 0.17,
+   "ajustado": true,
+   "frase": "Non-GAAP net income per share attributable to Braze, Inc. common stockholders, diluted $ 0.17",
+   "frases": [],
+   "evento": {
+    "simbolo": "BRZE",
+    "nome": "Braze, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 5309414324.758667,
+    "quando": "2026-12-08T21:00:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "AMC",
+    "eps_estimado": 0.14,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "alertado",
+   "surpresa_pct": 21.428571428571423,
+   "movimento_pct": 0.040527068,
+   "alertado_em": "2026-12-08T21:08:46.666953+00:00"
   }
  }
 }
