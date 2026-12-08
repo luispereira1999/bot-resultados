@@ -1477,6 +1477,30 @@
    "surpresa_pct": 28.169014084507054,
    "movimento_pct": 0.9316786,
    "alertado_em": "2026-12-08T12:32:36.481346+00:00"
+  },
+  "ASO|2026-12-08": {
+   "detetado": "2026-12-08T13:04:31.065582+00:00",
+   "entregue": "2026-12-08T08:03:03-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/exhibit991pressreleaseq320.htm",
+   "eps": 1.29,
+   "ajustado": true,
+   "frase": "Adjusted earnings per common share, diluted (1) 1.29 1.14 13.2%",
+   "frases": [
+    "Raised Sales & Profit Guidance, Including Adjusted EPS Range of $6.55 - $6.95"
+   ],
+   "evento": {
+    "simbolo": "ASO",
+    "nome": "Academy Sports and Outdoors, Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 3819738533.5604553,
+    "quando": "2026-12-08T13:30:00+00:00",
+    "dia": "2026-12-08",
+    "momento": "BMO",
+    "eps_estimado": 1.06,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
