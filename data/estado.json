@@ -204,6 +204,19 @@
    "movimento_alerta_pct": 0.040527068,
    "tipo_alerta": "after-hours",
    "antecipado": true
+  },
+  "CHWY|2026-12-09": {
+   "simbolo": "CHWY",
+   "nome": "Chewy, Inc.",
+   "mercado": "NYSE",
+   "dia": "2026-12-09",
+   "quando": "2026-12-09T13:30:00+00:00",
+   "momento": "BMO",
+   "surpresa_pct": 30.00000000000001,
+   "alerta_em": "2026-12-09T12:05:45.405957+00:00",
+   "movimento_alerta_pct": -0.8505523,
+   "tipo_alerta": "pre-market",
+   "antecipado": true
   }
  },
  "eu_eventos": [],
@@ -1687,6 +1700,33 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "CHWY|2026-12-09": {
+   "detetado": "2026-12-09T12:05:45.405957+00:00",
+   "entregue": "2026-12-09T07:05:17-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwyq32026exhibit991.htm",
+   "eps": 0.39,
+   "ajustado": true,
+   "frase": "Adjusted diluted earnings per share (1) of $0.39",
+   "frases": [
+    "“Q3 organic net sales increased 6.4% year over year, also above the high end of our organic sales guidance."
+   ],
+   "evento": {
+    "simbolo": "CHWY",
+    "nome": "Chewy, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 8267643389.271538,
+    "quando": "2026-12-09T13:30:00+00:00",
+    "dia": "2026-12-09",
+    "momento": "BMO",
+    "eps_estimado": 0.3,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "alertado",
+   "surpresa_pct": 30.00000000000001,
+   "movimento_pct": -0.8505523,
+   "alertado_em": "2026-12-09T12:05:45.405957+00:00"
   }
  }
 }
