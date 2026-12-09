@@ -1790,6 +1790,32 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "AVGO|2026-12-09": {
+   "detetado": "2026-12-09T21:20:25.723009+00:00",
+   "entregue": "2026-12-09T16:17:56-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "eps": 3.91,
+   "ajustado": true,
+   "frase": "Non-GAAP diluted EPS of $3.91",
+   "frases": [
+    "First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion, an increase of 100 percent from the prior year period",
+    "First quarter fiscal year 2027 Non-GAAP operating income guidance of approximately 66 percent of projected revenue (1)",
+    "“The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion.”"
+   ],
+   "evento": {
+    "simbolo": "AVGO",
+    "nome": "Broadcom Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 1493525552553.8105,
+    "quando": "2026-12-09T21:00:00+00:00",
+    "dia": "2026-12-09",
+    "momento": "AMC",
+    "eps_estimado": 3.83,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
