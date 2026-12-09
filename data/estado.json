@@ -1738,6 +1738,58 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "MTN|2026-12-09": {
+   "detetado": "2026-12-09T21:08:00.763023+00:00",
+   "entregue": "2026-12-09T16:06:33-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm",
+   "eps": -5.83,
+   "ajustado": false,
+   "frase": "Diluted net loss per share attributable to Vail Resorts, Inc. $ (5.83)",
+   "frases": [
+    "The Company reaffirmed its fiscal 2027 guidance, including net income attributable to Vail Resorts, Inc. of $158 million to $233 million and Resort Reported EBITDA of $805 million to $865 million.",
+    "For calendar year 2027, the Company announced plans to invest approximately $222 million to $227 million in core capital, consistent with its long-term capital investment guidance.",
+    "For calendar year 2027, the Company plans to invest approximately $222 million to $227 million in core capital, consistent with its long-term capital investment guidance, which adjusts for expected inflation and includes the impact of tariffs."
+   ],
+   "evento": {
+    "simbolo": "MTN",
+    "nome": "Vail Resorts, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 4893304487.0,
+    "quando": "2026-12-09T21:00:00+00:00",
+    "dia": "2026-12-09",
+    "momento": "AMC",
+    "eps_estimado": -5.57,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
+  },
+  "ADBE|2026-12-09": {
+   "detetado": "2026-12-09T21:08:00.763023+00:00",
+   "entregue": "2026-12-09T16:05:50-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+   "eps": 6.38,
+   "ajustado": true,
+   "frase": "Non-GAAP diluted net income per share 6.38 5.50 6.13 24.52 20.94",
+   "frases": [
+    "We expect the additional week to contribute approximately $520 million to Q1 and full-year revenue compared to a typical 52-week fiscal year.",
+    "1 Targets assume non-GAAP operating margin of ~46.5%, GAAP tax rate of ~20.5%, non-GAAP tax rate of ~18.0% and diluted share count of ~380 million for first quarter FY2027.",
+    "In addition, for FY2027, we expect ending ARR to grow approximately 3%, Creativity subscription revenue to be relatively flat year over year, Productivity subscription revenue to grow high single digits year over year and CXO subscription revenue to grow low…"
+   ],
+   "evento": {
+    "simbolo": "ADBE",
+    "nome": "Adobe Inc.",
+    "mercado": "NASDAQ",
+    "capitalizacao": 81080088812.25586,
+    "quando": "2026-12-09T21:00:00+00:00",
+    "dia": "2026-12-09",
+    "momento": "AMC",
+    "eps_estimado": 6.33,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
