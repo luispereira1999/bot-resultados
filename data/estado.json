@@ -1727,6 +1727,28 @@
    "surpresa_pct": 30.00000000000001,
    "movimento_pct": -0.8505523,
    "alertado_em": "2026-12-09T12:05:45.405957+00:00"
+  },
+  "CPB|2026-12-09": {
+   "detetado": "2026-12-09T12:18:06.418152+00:00",
+   "entregue": "2026-12-09T07:17:30-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "CPB",
+    "nome": "The Campbell's Company",
+    "mercado": "NASDAQ",
+    "capitalizacao": 6819196692.940025,
+    "quando": "2026-12-09T13:30:00+00:00",
+    "dia": "2026-12-09",
+    "momento": "BMO",
+    "eps_estimado": 0.42,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
