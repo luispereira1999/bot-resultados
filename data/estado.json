@@ -1819,6 +1819,30 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "UEC|2026-12-10": {
+   "detetado": "2026-12-10T11:04:00.148723+00:00",
+   "entregue": "2026-12-10T06:01:31-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/ex_1056496.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [
+    "Low-Cost Production Up 17% Year-Over-Year with Expected Rise to 110,000-125,000 Pounds in Fiscal Q2"
+   ],
+   "evento": {
+    "simbolo": "UEC",
+    "nome": "Uranium Energy Corp.",
+    "mercado": "NYSE American",
+    "capitalizacao": 2973507990.0,
+    "quando": "2026-12-10T13:30:00+00:00",
+    "dia": "2026-12-10",
+    "momento": "BMO",
+    "eps_estimado": null,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
