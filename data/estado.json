@@ -1869,6 +1869,31 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "CIEN|2026-12-10": {
+   "detetado": "2026-12-10T12:14:19.198614+00:00",
+   "entregue": "2026-12-10T07:13:41-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [
+    "Raising revenue guidance for fiscal year 2027 to $8.60 billion plus or minus $200 million, a 33% increase at the midpoint",
+    "Providing guidance for revenue in the range of $1.85 billion plus or minus $50 million for the first fiscal quarter of 2027"
+   ],
+   "evento": {
+    "simbolo": "CIEN",
+    "nome": "Ciena Corporation",
+    "mercado": "NYSE",
+    "capitalizacao": 37472902731.25,
+    "quando": "2026-12-10T13:30:00+00:00",
+    "dia": "2026-12-10",
+    "momento": "BMO",
+    "eps_estimado": 2.08,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
