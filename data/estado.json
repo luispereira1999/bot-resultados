@@ -1897,6 +1897,32 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "PL|2026-12-10": {
+   "detetado": "2026-12-10T21:07:03.096031+00:00",
+   "entregue": "2026-12-10T16:05:17-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+   "eps": 0.01,
+   "ajustado": true,
+   "frase": "Third quarter GAAP net loss per share was ($0.05) and non-GAAP net income per share was $0.01",
+   "frases": [
+    "For the fourth quarter of fiscal year 2027, ending January 31, 2027, Planet expects revenue to be in the range of approximately $113 million to $118 million.",
+    "For the full fiscal year 2027, Planet expects revenue to be in the range of approximately $430 million to $435 million.",
+    "For remaining performance obligations as of October 31, 2026, the Company expects to recognize approximately 45% within the next 12 months, approximately 67% within the next 24 months, and the remainder thereafter."
+   ],
+   "evento": {
+    "simbolo": "PL",
+    "nome": "Planet Labs PBC",
+    "mercado": "NYSE",
+    "capitalizacao": 4517172769.555301,
+    "quando": "2026-12-10T21:00:00+00:00",
+    "dia": "2026-12-10",
+    "momento": "AMC",
+    "eps_estimado": -0.02,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
