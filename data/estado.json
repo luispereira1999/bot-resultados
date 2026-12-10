@@ -1923,6 +1923,28 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "COST|2026-12-10": {
+   "detetado": "2026-12-10T21:22:21.787333+00:00",
+   "entregue": "2026-12-10T16:20:01-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "COST",
+    "nome": "Costco Wholesale Corporation",
+    "mercado": "NASDAQ",
+    "capitalizacao": 472517663624.78723,
+    "quando": "2026-12-10T21:00:00+00:00",
+    "dia": "2026-12-10",
+    "momento": "AMC",
+    "eps_estimado": 4.94,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
