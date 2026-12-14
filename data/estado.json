@@ -795,6 +795,32 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "ORCL|2026-12-14": {
+   "detetado": "2026-12-14T21:16:10.323989+00:00",
+   "entregue": "2026-12-14T16:15:02-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+   "eps": 2.04,
+   "ajustado": true,
+   "frase": "Q2 GAAP earnings per share of $1.58 and Q2 Non-GAAP earnings per share of $2.04",
+   "frases": [
+    "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+    "Oracle does not expect this shift in capital expenditures timing to impact overall spending for the full year and reaffirms its full-year fiscal 2027 capital expenditures guidance of $90 to $95 billion and net cash outlay for capital expenditures of…",
+    "Based on the timing of capital expenditures, customer prepayments and vendor financing, the company expects free cash flow in the second half of fiscal 2027 (2H FY27) to be approximately negative $5 billion."
+   ],
+   "evento": {
+    "simbolo": "ORCL",
+    "nome": "Oracle Corporation",
+    "mercado": "NYSE",
+    "capitalizacao": 308060724413.6681,
+    "quando": "2026-12-14T21:00:00+00:00",
+    "dia": "2026-12-14",
+    "momento": "AMC",
+    "eps_estimado": 1.89,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
