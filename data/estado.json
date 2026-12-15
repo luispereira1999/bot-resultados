@@ -869,6 +869,50 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "HEI|2026-12-15": {
+   "detetado": "2026-12-15T21:51:53.352645+00:00",
+   "entregue": "2026-12-15T16:50:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "HEI",
+    "nome": "HEICO Corporation",
+    "mercado": "NYSE",
+    "capitalizacao": 49963272287.5,
+    "quando": "2026-12-15T21:00:00+00:00",
+    "dia": "2026-12-15",
+    "momento": "AMC",
+    "eps_estimado": 1.64,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
+  },
+  "HEI-A|2026-12-15": {
+   "detetado": "2026-12-15T21:51:53.352645+00:00",
+   "entregue": "2026-12-15T16:50:37-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "HEI-A",
+    "nome": "HEICO Corporation",
+    "mercado": "NYSE",
+    "capitalizacao": 35960977539.3454,
+    "quando": "2026-12-15T21:00:00+00:00",
+    "dia": "2026-12-15",
+    "momento": "AMC",
+    "eps_estimado": null,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
