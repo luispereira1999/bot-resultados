@@ -845,6 +845,30 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "NDSN|2026-12-15": {
+   "detetado": "2026-12-15T21:35:31.341641+00:00",
+   "entregue": "2026-12-15T16:34:03-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
+   "eps": 3.52,
+   "ajustado": true,
+   "frase": "Adjusted earnings per diluted share were $3.52",
+   "frases": [
+    "Based on end market growth expectations, the addition of Contrinex and current exchange rates, we expect to deliver sales in the range of $3,245 to $3,365 million in fiscal 2027."
+   ],
+   "evento": {
+    "simbolo": "NDSN",
+    "nome": "Nordson Corporation",
+    "mercado": "NASDAQ",
+    "capitalizacao": 17779039823.27478,
+    "quando": "2026-12-15T21:00:00+00:00",
+    "dia": "2026-12-15",
+    "momento": "AMC",
+    "eps_estimado": 3.46,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
