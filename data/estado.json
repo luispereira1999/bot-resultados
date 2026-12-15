@@ -823,6 +823,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "WOR|2026-12-15": {
+   "detetado": "2026-12-15T21:25:08.960417+00:00",
+   "entregue": "2026-12-15T16:23:50-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+   "eps": 0.9,
+   "ajustado": true,
+   "frase": "ly diluted basis (“EPS – diluted”) improved to $0.87 from $0.55 per share, while adjusted EPS – diluted was $0.90",
+   "frases": [],
+   "evento": {
+    "simbolo": "WOR",
+    "nome": "Worthington Enterprises, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 2674802215.417824,
+    "quando": "2026-12-15T21:00:00+00:00",
+    "dia": "2026-12-15",
+    "momento": "AMC",
+    "eps_estimado": 0.71,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
