@@ -965,6 +965,30 @@
     "surpresa_pct": null
    },
    "estado": "a seguir"
+  },
+  "TTC|2026-12-16": {
+   "detetado": "2026-12-16T13:08:18.569098+00:00",
+   "entregue": "2026-12-16T08:07:03-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc12162026exhibit991.htm",
+   "eps": 1.01,
+   "ajustado": true,
+   "frase": "Diluted EPS 1.01 0.74 37 % 1.03 0.91 13 %",
+   "frases": [
+    "For fiscal 2027, The Toro Company expects organic sales growth of 3% to 5%, *adjusted operating margins to increase between 10 and 40 basis points and *adjusted earnings per share in the range of $4.90 to $5.20."
+   ],
+   "evento": {
+    "simbolo": "TTC",
+    "nome": "The Toro Company",
+    "mercado": "NYSE",
+    "capitalizacao": 9391553644.713089,
+    "quando": "2026-12-16T13:30:00+00:00",
+    "dia": "2026-12-16",
+    "momento": "BMO",
+    "eps_estimado": 0.98,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
