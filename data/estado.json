@@ -992,6 +992,30 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "LEN|2026-12-16": {
+   "detetado": "2026-12-16T21:35:55.205098+00:00",
+   "entregue": "2026-12-16T16:34:25-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+   "eps": 0.06,
+   "ajustado": false,
+   "frase": "Fourth quarter net earnings attributable to Lennar in 2026 were $14 million, or $0.06 per diluted share",
+   "frases": [
+    "As a percentage of revenues from home sales, selling, general and administrative expenses increased to 10.1% in the fourth quarter of 2026, from 7.9% in the fourth quarter of 2025, primarily due to less leverage as a result of lower revenues and an increase…"
+   ],
+   "evento": {
+    "simbolo": "LEN",
+    "nome": "Lennar Corporation",
+    "mercado": "NYSE",
+    "capitalizacao": 16636363785.871391,
+    "quando": "2026-12-16T21:00:00+00:00",
+    "dia": "2026-12-16",
+    "momento": "AMC",
+    "eps_estimado": 1.43,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
