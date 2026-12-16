@@ -916,6 +916,31 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "ABM|2026-12-16": {
+   "detetado": "2026-12-16T12:06:51.369290+00:00",
+   "entregue": "2026-12-16T07:05:28-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [
+    "For fiscal 2027, the company expects total revenue growth of 4% to 5%, and adjusted EPS of $4.15 to $4.45 (1)",
+    "Looking ahead to fiscal 2027, ABM expects solid performance with total revenue growth of 4% to 5%, including organic revenue growth of 3.5% to 4.5% and additional acquisition growth from WGNSTAR."
+   ],
+   "evento": {
+    "simbolo": "ABM",
+    "nome": "ABM Industries Incorporated",
+    "mercado": "NYSE",
+    "capitalizacao": 3078438398.671631,
+    "quando": "2026-12-16T13:30:00+00:00",
+    "dia": "2026-12-16",
+    "momento": "BMO",
+    "eps_estimado": 1.25,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
