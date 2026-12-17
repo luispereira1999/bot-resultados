@@ -1017,6 +1017,32 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "ACN|2026-12-17": {
+   "detetado": "2026-12-17T11:43:00.709205+00:00",
+   "entregue": "2026-12-17T06:41:25-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+   "eps": 4.06,
+   "ajustado": true,
+   "frase": "Diluted earnings per share (2) 4.06 3.54 0.40 3.94",
+   "frases": [
+    "Accenture delivers strong start to fiscal 2027 with broad-based growth and continued margin expansion; Company continues to expect full-year fiscal 2027 revenue growth to be 3% to 6% in local currency",
+    "Company continues to expect full-year revenue growth to be 3% to 6% in local currency",
+    "Diluted EPS guidance is now $14.11 to $14.53."
+   ],
+   "evento": {
+    "simbolo": "ACN",
+    "nome": "Accenture plc",
+    "mercado": "NYSE",
+    "capitalizacao": 130493904621.92459,
+    "quando": "2026-12-17T13:30:00+00:00",
+    "dia": "2026-12-17",
+    "momento": "BMO",
+    "eps_estimado": 3.94,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
