@@ -1162,6 +1162,26 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "MU|2026-12-17": {
+   "detetado": "2026-12-17T21:02:15.964982+00:00",
+   "entregue": "2026-12-17T16:02:00-05:00",
+   "url": null,
+   "eps": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "MU",
+    "nome": "Micron Technology, Inc.",
+    "mercado": "EUA",
+    "capitalizacao": 977779991928.9187,
+    "quando": "2026-12-17T21:00:00+00:00",
+    "dia": "2026-12-17",
+    "momento": "AMC",
+    "eps_estimado": 38.44,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "erro"
   }
  }
 }
