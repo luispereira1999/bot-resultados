@@ -1109,6 +1109,28 @@
    "surpresa_pct": 12.765957446808523,
    "movimento_pct": 1.4648361,
    "alertado_em": "2026-12-17T12:05:47.480217+00:00"
+  },
+  "FDS|2026-12-17": {
+   "detetado": "2026-12-17T12:07:52.501164+00:00",
+   "entregue": "2026-12-17T07:05:24-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/fdsq12027earningsrelease.htm",
+   "eps": 5.25,
+   "ajustado": true,
+   "frase": "Adjusted diluted EPS 5.25 4.51 16.4 %",
+   "frases": [],
+   "evento": {
+    "simbolo": "FDS",
+    "nome": "FactSet Research Systems Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 10665190050.893555,
+    "quando": "2026-12-17T13:30:00+00:00",
+    "dia": "2026-12-17",
+    "momento": "BMO",
+    "eps_estimado": 5.0,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
