@@ -1043,6 +1043,31 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "KMX|2026-12-17": {
+   "detetado": "2026-12-17T12:01:26.991174+00:00",
+   "entregue": "2026-12-17T07:00:32-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm",
+   "eps": 0.76,
+   "ajustado": true,
+   "frase": "Adjusted net earnings per diluted share (2) of $0.76",
+   "frases": [
+    "Full fiscal 2027 retail unit margins are expected to be down by less than $150 per unit as compared to fiscal year 2026, an improvement from the previously communicated expectation of less than $200.",
+    "Full fiscal 2027 EPP margins are expected to increase approximately $60 per unit, up from the previously communicated $35 per unit."
+   ],
+   "evento": {
+    "simbolo": "KMX",
+    "nome": "CarMax, Inc.",
+    "mercado": "NYSE",
+    "capitalizacao": 7014813262.034958,
+    "quando": "2026-12-17T13:30:00+00:00",
+    "dia": "2026-12-17",
+    "momento": "BMO",
+    "eps_estimado": 0.4,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "a seguir"
   }
  }
 }
