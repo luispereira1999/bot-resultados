@@ -1017,12 +1017,5 @@
    },
    "estado": "não bateu"
   }
- },
- "saude": {
-  "sec": {
-   "falhas": 1,
-   "avisado": false,
-   "erro": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&company=&dateb=&owner=include&start=0&count=100&output=atom"
-  }
  }
 }
