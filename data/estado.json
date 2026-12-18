@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "TOL|2026-12-07": "2026-12-08T09:16:41.346116+00:00",
   "SUNB|2026-12-08": "2026-12-08T13:32:09.895818+00:00",
   "UNFI|2026-12-08": "2026-12-08T13:32:09.895818+00:00",
   "AZO|2026-12-08": "2026-12-08T13:32:09.895818+00:00",
@@ -117,55 +116,11 @@
   }
  },
  "eu_eventos": [],
- "eu_atualizado": "2026-12-17",
+ "eu_atualizado": "2026-12-18",
  "ultimo_resumo_manha": "2026-12-17",
  "ultimo_resumo_premarket": "2026-12-17",
  "ultima_revisao": "2026-12-17",
  "sec": {
-  "KEN|2026-12-07": {
-   "detetado": "2026-12-07T11:06:30.731902+00:00",
-   "entregue": "2026-12-07T06:02:42-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/1611005/000117891326005540/exhibit_99-1.htm",
-   "eps": null,
-   "ajustado": false,
-   "frase": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "KEN",
-    "nome": "Kenon Holdings Ltd.",
-    "mercado": "NYSE",
-    "capitalizacao": 3369329140.846649,
-    "quando": "2026-12-07T21:00:00+00:00",
-    "dia": "2026-12-07",
-    "momento": "AMC",
-    "eps_estimado": null,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "sem EPS"
-  },
-  "TOL|2026-12-07": {
-   "detetado": "2026-12-07T21:42:24.516330+00:00",
-   "entregue": "2026-12-07T16:39:50-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
-   "eps": 4.11,
-   "ajustado": false,
-   "frase": "Diluted earnings 4.11 4.58 11.94 13.49",
-   "frases": [],
-   "evento": {
-    "simbolo": "TOL",
-    "nome": "Toll Brothers, Inc.",
-    "mercado": "NYSE",
-    "capitalizacao": 13347493512.420654,
-    "quando": "2026-12-07T21:00:00+00:00",
-    "dia": "2026-12-07",
-    "momento": "AMC",
-    "eps_estimado": 4.85,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "não bateu"
-  },
   "THO|2026-12-08": {
    "detetado": "2026-12-08T11:33:53.622176+00:00",
    "entregue": "2026-12-08T06:32:38-05:00",
