@@ -1187,6 +1187,28 @@
     "surpresa_pct": null
    },
    "estado": "sem EPS"
+  },
+  "DRI|2026-12-18": {
+   "detetado": "2026-12-18T12:05:50.137752+00:00",
+   "entregue": "2026-12-18T07:04:19-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "DRI",
+    "nome": "Darden Restaurants, Inc.",
+    "mercado": "EUA",
+    "capitalizacao": 26193787166.725708,
+    "quando": "2026-12-18T13:30:00+00:00",
+    "dia": "2026-12-18",
+    "momento": "BMO",
+    "eps_estimado": 2.25,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
