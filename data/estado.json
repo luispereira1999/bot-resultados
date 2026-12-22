@@ -495,6 +495,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "PAYX|2026-12-22": {
+   "detetado": "2026-12-22T13:39:12.045243+00:00",
+   "entregue": "2026-12-22T08:35:41-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
+   "eps": 1.3,
+   "ajustado": true,
+   "frase": "Diluted earnings per share increased 3% to $1.13 and adjusted diluted earnings per share increased 3% to $1.30",
+   "frases": [],
+   "evento": {
+    "simbolo": "PAYX",
+    "nome": "Paychex, Inc.",
+    "mercado": "EUA",
+    "capitalizacao": 38253661302.67014,
+    "quando": "2026-12-22T13:30:00+00:00",
+    "dia": "2026-12-22",
+    "momento": "BMO",
+    "eps_estimado": 1.28,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "não bateu"
   }
  }
 }
