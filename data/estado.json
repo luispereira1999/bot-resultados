@@ -518,6 +518,28 @@
     "surpresa_pct": null
    },
    "estado": "não bateu"
+  },
+  "KBH|2026-12-22": {
+   "detetado": "2026-12-22T21:15:12.666530+00:00",
+   "entregue": "2026-12-22T16:15:29-05:00",
+   "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
+   "eps": null,
+   "ajustado": false,
+   "frase": null,
+   "frases": [],
+   "evento": {
+    "simbolo": "KBH",
+    "nome": "KB Home",
+    "mercado": "EUA",
+    "capitalizacao": 2351517929.5582886,
+    "quando": "2026-12-22T21:00:00+00:00",
+    "dia": "2026-12-22",
+    "momento": "AMC",
+    "eps_estimado": 1.2,
+    "eps_real": null,
+    "surpresa_pct": null
+   },
+   "estado": "sem EPS"
   }
  }
 }
