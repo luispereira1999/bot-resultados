@@ -1,8 +1,5 @@
 {
  "vistos": {
-  "WOR|2026-12-15": "2026-12-15T22:36:53.170175+00:00",
-  "HEI|2026-12-15": "2026-12-16T01:38:06.897012+00:00",
-  "NDSN|2026-12-15": "2026-12-16T01:38:06.897012+00:00",
   "ABM|2026-12-16": "2026-12-16T13:33:56.645146+00:00",
   "JBL|2026-12-16": "2026-12-16T14:39:19.481044+00:00",
   "TTC|2026-12-16": "2026-12-16T16:38:12.898742+00:00",
@@ -37,101 +34,11 @@
   }
  },
  "eu_eventos": [],
- "eu_atualizado": "2026-12-25",
+ "eu_atualizado": "2026-12-26",
  "ultimo_resumo_manha": "2026-12-25",
  "ultimo_resumo_premarket": "2026-12-25",
- "ultima_revisao": "2026-12-25",
+ "ultima_revisao": "2026-12-26",
  "sec": {
-  "WOR|2026-12-15": {
-   "detetado": "2026-12-15T21:25:08.960417+00:00",
-   "entregue": "2026-12-15T16:23:50-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
-   "eps": 0.9,
-   "ajustado": true,
-   "frase": "ly diluted basis (“EPS – diluted”) improved to $0.87 from $0.55 per share, while adjusted EPS – diluted was $0.90",
-   "frases": [],
-   "evento": {
-    "simbolo": "WOR",
-    "nome": "Worthington Enterprises, Inc.",
-    "mercado": "NYSE",
-    "capitalizacao": 2674802215.417824,
-    "quando": "2026-12-15T21:00:00+00:00",
-    "dia": "2026-12-15",
-    "momento": "AMC",
-    "eps_estimado": 0.71,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "a seguir"
-  },
-  "NDSN|2026-12-15": {
-   "detetado": "2026-12-15T21:35:31.341641+00:00",
-   "entregue": "2026-12-15T16:34:03-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
-   "eps": 3.52,
-   "ajustado": true,
-   "frase": "Adjusted earnings per diluted share were $3.52",
-   "frases": [
-    "Based on end market growth expectations, the addition of Contrinex and current exchange rates, we expect to deliver sales in the range of $3,245 to $3,365 million in fiscal 2027."
-   ],
-   "evento": {
-    "simbolo": "NDSN",
-    "nome": "Nordson Corporation",
-    "mercado": "NASDAQ",
-    "capitalizacao": 17779039823.27478,
-    "quando": "2026-12-15T21:00:00+00:00",
-    "dia": "2026-12-15",
-    "momento": "AMC",
-    "eps_estimado": 3.46,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "não bateu"
-  },
-  "HEI|2026-12-15": {
-   "detetado": "2026-12-15T21:51:53.352645+00:00",
-   "entregue": "2026-12-15T16:50:37-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
-   "eps": null,
-   "ajustado": false,
-   "frase": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "HEI",
-    "nome": "HEICO Corporation",
-    "mercado": "NYSE",
-    "capitalizacao": 49963272287.5,
-    "quando": "2026-12-15T21:00:00+00:00",
-    "dia": "2026-12-15",
-    "momento": "AMC",
-    "eps_estimado": 1.64,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "sem EPS"
-  },
-  "HEI-A|2026-12-15": {
-   "detetado": "2026-12-15T21:51:53.352645+00:00",
-   "entregue": "2026-12-15T16:50:37-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
-   "eps": null,
-   "ajustado": false,
-   "frase": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "HEI-A",
-    "nome": "HEICO Corporation",
-    "mercado": "NYSE",
-    "capitalizacao": 35960977539.3454,
-    "quando": "2026-12-15T21:00:00+00:00",
-    "dia": "2026-12-15",
-    "momento": "AMC",
-    "eps_estimado": null,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "sem EPS"
-  },
   "ABM|2026-12-16": {
    "detetado": "2026-12-16T12:06:51.369290+00:00",
    "entregue": "2026-12-16T07:05:28-05:00",
