@@ -1,58 +1,10 @@
 {
- "vistos": {
-  "PAYX|2026-12-22": "2026-12-22T16:35:46.625846+00:00",
-  "KBH|2026-12-22": "2026-12-23T01:36:38.280206+00:00"
- },
+ "vistos": {},
  "positivos": {},
  "eu_eventos": [],
- "eu_atualizado": "2027-01-01",
+ "eu_atualizado": "2027-01-02",
  "ultimo_resumo_manha": "2027-01-01",
  "ultimo_resumo_premarket": "2027-01-01",
- "ultima_revisao": "2027-01-01",
- "sec": {
-  "PAYX|2026-12-22": {
-   "detetado": "2026-12-22T13:39:12.045243+00:00",
-   "entregue": "2026-12-22T08:35:41-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
-   "eps": 1.3,
-   "ajustado": true,
-   "frase": "Diluted earnings per share increased 3% to $1.13 and adjusted diluted earnings per share increased 3% to $1.30",
-   "frases": [],
-   "evento": {
-    "simbolo": "PAYX",
-    "nome": "Paychex, Inc.",
-    "mercado": "EUA",
-    "capitalizacao": 38253661302.67014,
-    "quando": "2026-12-22T13:30:00+00:00",
-    "dia": "2026-12-22",
-    "momento": "BMO",
-    "eps_estimado": 1.28,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "não bateu"
-  },
-  "KBH|2026-12-22": {
-   "detetado": "2026-12-22T21:15:12.666530+00:00",
-   "entregue": "2026-12-22T16:15:29-05:00",
-   "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
-   "eps": null,
-   "ajustado": false,
-   "frase": null,
-   "frases": [],
-   "evento": {
-    "simbolo": "KBH",
-    "nome": "KB Home",
-    "mercado": "EUA",
-    "capitalizacao": 2351517929.5582886,
-    "quando": "2026-12-22T21:00:00+00:00",
-    "dia": "2026-12-22",
-    "momento": "AMC",
-    "eps_estimado": 1.2,
-    "eps_real": null,
-    "surpresa_pct": null
-   },
-   "estado": "sem EPS"
-  }
- }
+ "ultima_revisao": "2027-01-02",
+ "sec": {}
 }
